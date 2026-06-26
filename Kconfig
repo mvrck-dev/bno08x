@@ -1,0 +1,11 @@
+menuconfig BNO08X
+	bool "BNO08x IMU Sensor Support"
+	default y
+	help
+	  Enable support for the BNO08x IMU sensor using the Hillcrest SH-2 library.
+
+if BNO08X
+
+# Put any additional BNO08x specific Kconfig options here.
+
+endif # BNO08X
