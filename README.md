@@ -1,5 +1,5 @@
 <div align="center">
-  <h1>🚀 BNO08x Zephyr Driver</h1>
+  <h1>BNO08x Zephyr Driver</h1>
   <p><strong>A clean, plug-and-play Zephyr RTOS driver for the BNO08x IMU with Sensor Fusion.</strong></p>
   
   [![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
@@ -14,7 +14,7 @@ This repository packages the official Hillcrest SH-2 library into a native **Zep
 
 ---
 
-## 📦 Installation
+## Installation
 
 This driver is structured as a Zephyr out-of-tree module. To add it to your project, simply add it to your `west.yml` manifest file:
 
@@ -30,7 +30,7 @@ Then, run `west update` to fetch the module into your workspace.
 
 ---
 
-## ⚙️ Configuration
+## Configuration
 
 ### 1. Kconfig (`prj.conf`)
 Enable the module and the required Zephyr I2C subsystem in your `prj.conf`:
@@ -65,7 +65,7 @@ Add the BNO08x to your board's device tree overlay on the appropriate I2C bus. M
 
 ---
 
-## 🛠️ Usage Example
+## Usage Example
 
 Here is a minimal example of how to initialize the sensor and read the Game Rotation Vector (quaternions) to calculate pitch, roll, and yaw.
 
@@ -113,7 +113,7 @@ void main(void) {
 
 ---
 
-## 📜 License
+## License
 
 This module wraps the original Hillcrest Laboratories SH-2 library. 
 The core SH-2 library and the Zephyr wrapper code are provided under the **Apache License 2.0**. See the `LICENSE` file for details.
